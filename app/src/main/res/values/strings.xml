@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">یادرو</string>
+    <string name="tagline">هرگز یک نوبت دارو را از دست ندهید</string>
+
+    <!-- Notification channel -->
+    <string name="channel_reminders_name">یادآوری دارو</string>
+    <string name="channel_reminders_desc">هشدارهای یادآوری زمان مصرف دارو با صدای سبک هشدار</string>
+    <string name="channel_general_name">عمومی</string>
+    <string name="channel_general_desc">اعلان‌های عمومی برنامه</string>
+
+    <!-- Reminder notification -->
+    <string name="notif_reminder_title">یادآوری مصرف دارو</string>
+    <string name="notif_action_taken">مصرف شد</string>
+    <string name="notif_action_skipped">رد شد</string>
+    <string name="notif_test_title">اعلان آزمایشی یادرو</string>
+    <string name="notif_test_text">اگر این اعلان را می‌بینید، یادآوری‌ها روی دستگاه شما کار می‌کنند.</string>
+</resources>

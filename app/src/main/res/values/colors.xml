@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="yadro_bg_dark">#111318</color>
+    <color name="yadro_bg_light">#F5F7F6</color>
+    <color name="ic_launcher_background">#0A0C11</color>
+    <color name="yadro_primary">#247D5B</color>
+</resources>
